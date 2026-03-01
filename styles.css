@@ -1,0 +1,73 @@
+/* =========================
+   SmartVault Professional Theme
+========================= */
+
+body {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar Styling */
+.navbar {
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Card Styling */
+.card {
+    border-radius: 20px;
+    border: none;
+    box-shadow: 0px 15px 35px rgba(0,0,0,0.2);
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: #2a5298;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #1e3c72;
+}
+
+.btn-success {
+    background-color: #28a745;
+    border: none;
+}
+
+.btn-success:hover {
+    background-color: #218838;
+}
+
+.btn-danger {
+    border-radius: 8px;
+}
+
+/* Balance Text */
+h3 {
+    font-weight: 600;
+}
+
+/* Table Styling */
+.table {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table th {
+    background-color: #2a5298;
+    color: white;
+}
+
+/* Flash Messages */
+.alert {
+    border-radius: 12px;
+}
+
+/* Smooth Fade Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

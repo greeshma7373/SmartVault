@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+<h3>Your Transactions</h3>
+<table class="table table-bordered">
+    <tr>
+        <th>Type</th>
+        <th>Amount</th>
+        <th>Date</th>
+    </tr>
+    {% for t in transactions %}
+    <tr>
+        <td>{{ t.type }}</td>
+        <td>₹{{ t.amount }}</td>
+        <td>{{ t.date }}</td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}
